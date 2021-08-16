@@ -1,7 +1,8 @@
 <가상 스위치>
 * 유형 : 내부
 * 이름 : NIC-01
-
+* IP 주소 : 10.0.0.254
+* 서브넷 마스크 : 255.255.0.0
 
 
 ***
@@ -34,8 +35,5 @@
 * Gateway : 10.0.0.254
 * Name Server : 168.126.63.1, 168.126.63.2
 
-[Python 3.8 설치]
+[Python 3.8]
 * python3 --version 으로 버전 확인
-* python3.8 버전이 아닐 경우 설치
-a. sudo apt-get update
-b. sudo apt install python3.8
