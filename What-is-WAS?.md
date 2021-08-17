@@ -9,7 +9,7 @@
 
 
 ### **References**
-* ##
+##
 [네이버 지식백과] 웹 애플리케이션 서버 [Web Application Server] (IT용어사전, 한국정보통신기술협회)
 "https://terms.naver.com/entry.naver?docId=3484021&cid=58439&categoryId=58439":https://terms.naver.com/entry.naver?docId=3484021&cid=58439&categoryId=58439
 
