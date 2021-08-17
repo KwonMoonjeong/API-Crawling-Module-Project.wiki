@@ -1,7 +1,7 @@
 ### Hyper-V   
 * [What is Hyper-V?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Hyper-V%3F) 
 * [Set Hyper-V](https://github.com/KwonMoonjeong/module_project1/wiki/Set-Hyper-V)
-* Configuration
+* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(Hyper-V))
 
 ### Network   
 * [Network Diagram](https://github.com/KwonMoonjeong/module_project1/wiki/Network-Diagram)
