@@ -14,7 +14,7 @@ bq. * What is Apache?
 bq. * Why we choose Apache?
 bq. * Configuration
 
-WAS Server
+WAS
 * What is WAS?
 * Configuration
 
