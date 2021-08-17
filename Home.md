@@ -17,8 +17,7 @@
     * Configuration   
 
 ### WAS
-***
-   
+**
 * [What is WAS?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F)   
 * Configuration   
 
