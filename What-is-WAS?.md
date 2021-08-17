@@ -1,4 +1,4 @@
-![Untitled Workspace](https://user-images.githubusercontent.com/87647372/129654438-4a225bc4-279d-4c7c-85f6-74ea2e228547.jpg)
+![KakaoTalk_20210817_110528170](https://user-images.githubusercontent.com/87647372/129654599-f80913ed-ab1a-4c03-bc62-7b52a0285464.png)
 
 * WAS(Web Application Server)는 웹 애플리케이션 서버/웹 응용 서버이다.
 * 클라이언트/서버 환경에서 HTTP를 통해 트랜잭션 처리 및 관리와 애플리케이션 실행 환경을 제공하는 미들웨어 소프트웨어 서버이다.
