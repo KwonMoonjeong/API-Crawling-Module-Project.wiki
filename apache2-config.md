@@ -6,26 +6,39 @@ $ sudo apt-get install -y apache2
 3. apache2 버전 확인
 $ apache2 -v   
 server version : Apache/2.4.41 (Ubuntu)
-
-### apache2 configure
-* 서버 버전정보 노출 차단   
-1. $ sudo vi /etc/apache2/conf-available/security.conf   
-2. ServerTokens OS -> ServerTokens Prod 로 변경  
-(ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)   
-(OS : Apache/2.4.18 (Ubuntu) , Prod : Apache)   
+ 
+### /etc/apache2/apache2.conf 설정  
 * 디렉토리 인덱싱 차단
-1. $ sudo vi /etc/apache2/apache2.conf   
-2. indexes 제거  
-\<변경전>  
-    <Directory /var/www/>  
-    Options Indexes FollowSymLinks  
-    AllowOverride None  
-    Require All granted  
-\</Director>  
-\<변경후>  
-    \<Directory /var/www/>  
-    Options FollowSymLinks  
-    AllowOverride None  
-    Require All granted  
-\</Director>  
-* 
+1. <Directory (경로)> Options의 indexes 제거  
+2. Options Indexes FollowSymLinks ->
+    Options FollowSymLinks   
+3. 이후 (경로)와 하위 디렉터리는 디렉토리 인덱싱을 시도할 시 에러를 출력  
+* 심볼릭 링크 차단
+1. <Directory (경로)> Options의 FollowSymLinks 제거  
+2. Options FollowSymLinks -> Options None  
+3. 이후 심볼릭 링크로 서버 루트 위의 파일을 열람할 수 없게 된다.  
+* HTTP Method 제한
+1. <Directory (경로)>에 다음과 같은 구문을 추가  
+\<Limit GET POST>  
+Order deny,allow  
+Allow from all  
+\</Limit>  
+\<LimitExecpt GET POST>  
+Order deny,allow  
+Deny from all  
+\</LimitExecpt>  
+2. 이후 Get POST 메소드만 허용하고 이외의 메소드는 거부한다.  
+
+### /etc/apache2/conf-available/security.conf 설정
+* 서버 버전정보 노출 차단   
+1. ServerTokens OS -> ServerTokens Prod 로 변경  
+(ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)   
+2. 이후 OS : Apache/2.4.18 (Ubuntu)로 노출되는 서버 정보가  Prod : Apache로 변경된다.  
+
+### /etc/apache2/sites-available/default-ssl.conf 설정  
+* 에러페이지 설정  
+1. 에러 코드와 에러 페이지에 있는 내용은 공격자에게 서버에 대한 정보를 제공하고 2차적인 공격을 할 수 있게 해주는 정보가 된다.  
+2. 설정파일에서 ErrorDocument 옵션을 다음과 같이 추가한다.  
+ErrorDocument 404 /404.html  
+ErrorDocument 403 /403.html
+3. 이후 
