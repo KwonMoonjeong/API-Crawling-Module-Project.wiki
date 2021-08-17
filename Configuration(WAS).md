@@ -7,7 +7,7 @@
 * 가상 하드디스크 이름 : ubuntu20-WAS.vhdx
 * 가상 하드디스크 위치 : C:\HyperV\VHDX\
 * 가상 하드디스크 용량 : 30기가
-* 운영체제 : ubuntu 20.04.2 amd64
+* 운영체제 : Ubuntu 20.04.2 AMD64
 * 언어 : English
 * 키보드 : korean
 
