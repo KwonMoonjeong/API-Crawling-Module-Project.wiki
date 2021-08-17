@@ -22,7 +22,7 @@
   </ul>
 <h1>WAS</h1>
   <ul>
-    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F">What is WAS Server?</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F">What is WAS?</a></li>
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS)">Configuration</a></li>
   <h2>Python</h2>
      <ul>
