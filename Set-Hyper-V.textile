@@ -5,7 +5,10 @@
 2.오른쪽의 관련 설정에서 프로그램 및 기능 선택
 
 3.Windows 기능 사용/사용 안 함을 선택
+<a href="https://ibb.co/xC9RfZb"><img src="https://i.ibb.co/FxZj0p1/aaa.png" alt="aaa" border="0"></a>
 
 4.Hyper-V를 선택하고 확인을 클릭
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GQfWFcW/Kakao-Talk-20210817-103315401.png" alt="Kakao-Talk-20210817-103315401" border="0"></a><br /><br />
 5.컴퓨터 다시 시작
+
+출처 : https://docs.microsoft.com/ko-kr/virtualization/hyper-v-on-windows/quick-start/enable-hyper-v
