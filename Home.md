@@ -20,4 +20,4 @@
 * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS))   
 
 ### Python   
-* Configuration   
+* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python))   
