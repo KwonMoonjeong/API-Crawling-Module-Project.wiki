@@ -11,4 +11,7 @@
 
 가장 기본적인 단계에서, 브라우저가 웹 서버에서 불려진 파일을 필요로 할때, 브라우저는 HTTP를 통해 파일을 요청합니다. 요청이 올바른 웹 서버(하드웨어)에 도달하였을 때, HTTP 서버(software)는 요청된 문서를 HTTP를 이용해 보내줍니다. 
 
-자료출처 - https://developer.mozilla.org/ko/docs/Learn/Common_questions/What_is_a_web_server
+
+
+## **References**
+https://developer.mozilla.org/ko/docs/Learn/Common_questions/What_is_a_web_server
