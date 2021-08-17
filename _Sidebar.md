@@ -20,7 +20,7 @@
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2)">Configuration</a></li>
      </ul>
   </ul>
-<h1>WAS Server</h1>
+<h1>WAS</h1>
   <ul>
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F">What is WAS Server?</a></li>
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS)">Configuration</a></li>
