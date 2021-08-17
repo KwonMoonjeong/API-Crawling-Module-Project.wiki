@@ -21,9 +21,6 @@
 언어 : English
 키보드 : korean
 
--언어 : English
-키보드 : korean
-
 -IP설정
 IP : subnet : 10.0.0.0/16 
 Address : 10.0.0.10 
