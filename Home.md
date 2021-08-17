@@ -9,7 +9,7 @@
 ### WEB Server   
 * [What is WEB Server?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WEB-Server%3F)   
 * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/WEB-CONFIGURATION)   
-* HTTP Method(GET/POST)   
+* [HTTP Method(GET/POST)](https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST))   
 
 * ## Apache   
     * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)   
