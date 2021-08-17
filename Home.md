@@ -12,8 +12,7 @@
      * [HTTP Method(GET/POST)](https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST))   
 
 * ## Apache   
-    * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)   
-    * Why we choose Apache?   
+    * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)    
     * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2))   
 
 ### WAS
