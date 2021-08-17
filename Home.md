@@ -1,5 +1,7 @@
 ### Hyper-V   
-* [What is Hyper-V?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Hyper-V%3F)   
+* What is Hyper-V?  
+* Set Hyper-V
+* Configuration
 
 ### Network   
 * Network Diagram   
