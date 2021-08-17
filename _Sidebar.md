@@ -26,6 +26,6 @@
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS)">Configuration</a></li>
   <h2>Python</h2>
      <ul>
-     <li type="circle"><a href="">Configuration</a></li>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python)">Configuration</a></li>
      </ul>
   </ul>
