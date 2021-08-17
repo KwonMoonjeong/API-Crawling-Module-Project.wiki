@@ -17,7 +17,6 @@
   <h2>Apache</h2>
      <ul>
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F">What is Apache?</a></li>
-     <li type="circle"><a href="">Why we choose Apache?</a></li>
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2)">Configuration</a></li>
      </ul>
   </ul>
