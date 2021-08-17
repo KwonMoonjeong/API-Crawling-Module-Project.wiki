@@ -35,7 +35,7 @@ Deny from all
 (ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)   
 2. 이후 OS : Apache/2.4.18 (Ubuntu)로 노출되는 서버 정보가  Prod : Apache로 변경된다.  
 
-### /etc/apache2/sites-available/default-ssl.conf 설정  
+### /etc/apache2/sites-available/000-default-.conf 설정  
 * 에러페이지 설정  
 1. 에러 코드와 에러 페이지에 있는 내용은 공격자에게 서버에 대한 정보를 제공하고 2차적인 공격을 할 수 있게 해주는 정보가 된다.  
 2. 설정파일에서 ErrorDocument 옵션을 다음과 같이 추가한다.  
