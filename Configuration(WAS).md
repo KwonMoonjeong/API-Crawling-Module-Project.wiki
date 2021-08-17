@@ -17,12 +17,12 @@
 * Address : 10.0.4.25
 * Gateway : 10.0.0.254
 * Name Server : 168.126.63.1, 168.126.63.2
-* search domains : 168.126.63.1, 168.126.63.2
+* Search domains : 168.126.63.1, 168.126.63.2
 
 
 ## profile
-* user name : infosec-was
-* server name : infosec-was01
-* login user name : infosec
-* login password : Pa$$w0rd
-* install SSH
+* User name : infosec-was
+* Server name : infosec-was01
+* Login user name : infosec
+* Login password : Pa$$w0rd
+* Install SSH
