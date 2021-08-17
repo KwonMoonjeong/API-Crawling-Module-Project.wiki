@@ -8,7 +8,7 @@
 * WAS로 인해 안정된 시스템 구성이 가능하여 안정적 서비스 보장, 자동적인 어플리케이션 복구기능을 제공하며, 업무 로직이 중간 어플리케이션 서버에 존재하여 쉽고 빠르게 구축할 수 있다.
 
 
-### **References**
+## **References**
 ##
 [네이버 지식백과] 웹 애플리케이션 서버 [Web Application Server] (IT용어사전, 한국정보통신기술협회)
 "https://terms.naver.com/entry.naver?docId=3484021&cid=58439&categoryId=58439":https://terms.naver.com/entry.naver?docId=3484021&cid=58439&categoryId=58439
