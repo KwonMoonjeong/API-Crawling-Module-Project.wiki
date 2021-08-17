@@ -12,3 +12,5 @@
      -64비트 프로세서
      -VM 모니터 모드 확장을 지원하는 CPU
      -최소 4GB의 메모리
+
+<출처 : https://docs.microsoft.com/ko-kr/virtualization/hyper-v-on-windows/about/ >
