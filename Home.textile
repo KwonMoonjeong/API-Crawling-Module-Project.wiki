@@ -15,7 +15,7 @@ bq. * Why we choose Apache?
 bq. * Configuration
 
 WAS Server
-* What is WAS Server?
+* What is WAS?
 * Configuration
 
 Python
