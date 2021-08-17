@@ -10,9 +10,9 @@
  $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8. 1  
 (python 위치 확인 : whereis python)
 
-### 파이썬 alias 사용 (python3을 python으로 간단하게 사용하기 위함이다.)  
-1. 홈 디렉토리로 이동  
-2. vi .bashrc (.bashrc는 bash에서 작업할 때마다 수행되는 파일)  
+### 파이썬 alias 사용 (python3을 python으로 간단하게 사용하기 위함이다.)
+1. 홈 디렉토리로 이동
+2. vi .bashrc (.bashrc는 bash에서 작업할 때마다 수행되는 파일)
 3. alias python='python3' 추가
 4. 저장
 
