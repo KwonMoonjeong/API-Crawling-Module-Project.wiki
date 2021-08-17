@@ -1,4 +1,4 @@
-![](https://ibb.co/0FgYT1w)
+![https://ibb.co/0FgYT1w](https://ibb.co/0FgYT1w)
 
 * WAS(Web Application Server)는 웹 애플리케이션 서버/웹 응용 서버이다.
 * 클라이언트/서버 환경에서 HTTP를 통해 트랜잭션 처리 및 관리와 애플리케이션 실행 환경을 제공하는 미들웨어 소프트웨어 서버이다.
