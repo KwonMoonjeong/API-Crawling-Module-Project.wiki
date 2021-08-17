@@ -14,9 +14,9 @@
     * Why we choose Apache?   
     * Configuration   
 
-WAS   
+### WAS   
 * What is WAS?   
 * Configuration   
 
-Python   
+### Python   
 * Configuration   
