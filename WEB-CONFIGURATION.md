@@ -18,6 +18,23 @@
 
 -자동검사점: x
 
-![web network](https://user-images.githubusercontent.com/87656523/129649352-9b531370-2148-444f-a2a4-acd6a5250116.PNG)
+언어 : English
+키보드 : korean
+
+-언어 : English
+키보드 : korean
+
+IP :
+subnet : 10.0.0.0/16
+Address : 10.0.0.10
+Gateway : 10.0.0.254
+Name Server : 168.126.63.1, 168.126.63.2
+search domains : 168.126.63.1, 168.126.63.2
+profile :
+user name : infosec-web
+server name : infosec-web01
+login user name : infosec
+login password : Pa$$w0rd
+install SSH
 
 
