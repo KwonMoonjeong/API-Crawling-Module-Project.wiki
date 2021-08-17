@@ -1,3 +1,4 @@
+## **정의와 역할**
 ![KakaoTalk_20210817_110528170](https://user-images.githubusercontent.com/87647372/129654599-f80913ed-ab1a-4c03-bc62-7b52a0285464.png)
 
 * WAS(Web Application Server)는 웹 애플리케이션 서버/웹 응용 서버이다.
