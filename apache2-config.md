@@ -41,4 +41,4 @@ Deny from all
 2. 설정파일에서 ErrorDocument 옵션을 다음과 같이 추가한다.  
 ErrorDocument 404 /404.html  
 ErrorDocument 403 /403.html
-3. 이후 
+3. 이후 404에러 또는 403 에러가 발생 시 404.html 또는 403.html 파일을 보여준다
