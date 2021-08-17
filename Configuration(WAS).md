@@ -1,4 +1,5 @@
-- VM 설정
+## VM 설정
+##
 VM 이름 : ubuntu20-WAS
 VM 세대 : 2
 가상 메모리 : 4기가(4096MB) 동적 메모리 사용하지 않음
@@ -11,14 +12,16 @@ VM 세대 : 2
 언어 : English
 키보드 : korean
 
-- IP 설정
+## IP 설정
+##
 Subnet : 10.0.0.0/16
 Address : 10.0.4.25
 Gateway : 10.0.0.254
 Name Server : 168.126.63.1, 168.126.63.2
 search domains : 168.126.63.1, 168.126.63.2
 
-- profile
+## profile
+##
 user name : infosec-was
 server name : infosec-was01
 login user name : infosec
