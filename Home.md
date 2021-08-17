@@ -1,23 +1,31 @@
-### Hyper-V   
-* [What is Hyper-V?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Hyper-V%3F) 
-* [Set Hyper-V](https://github.com/KwonMoonjeong/module_project1/wiki/Set-Hyper-V)
-* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(Hyper-V))
-
-### Network   
-* [Network Diagram](https://github.com/KwonMoonjeong/module_project1/wiki/Network-Diagram)
-
-### WEB Server   
-* [What is WEB Server?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WEB-Server%3F)   
-* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/CONFIGURATION(WEB))   
-* [HTTP Method(GET/POST)](https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST))   
-
-### Apache   
-* [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)    
-* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2))   
-
-### WAS
-* [What is WAS?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F)   
-* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS))   
-
-### Python   
-* [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python))   
+<h1><a href="https://github.com/KwonMoonjeong/module_project1/wiki">Home</a></h>
+<h1>Hyper-V</h1>
+  <ul>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Hyper-V%3F">What is Hyper-V?</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Set-Hyper-V">Set Hyper-V</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(Hyper-V)">Configuration</a></li>
+  </ul>
+<h1>Network</h1>
+  <ul>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Network-Diagram">Network Diagram</a></li>
+  </ul>
+<h1>WEB Server</h1>
+  <ul>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WEB-Server%3F">What is WEB Server?</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/CONFIGURATION(WEB)">Configuration</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST)">HTTP Method(GET/POST)</a></li>
+  <h2>Apache</h2>
+     <ul>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F">What is Apache?</a></li>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2)">Configuration</a></li>
+     </ul>
+  </ul>
+<h1>WAS Server</h1>
+  <ul>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F">What is WAS Server?</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS)">Configuration</a></li>
+  <h2>Python</h2>
+     <ul>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python)">Configuration</a></li>
+     </ul>
+  </ul>
