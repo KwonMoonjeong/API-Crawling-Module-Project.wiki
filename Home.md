@@ -14,7 +14,7 @@
 * ## Apache   
     * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)   
     * Why we choose Apache?   
-    * Configuration   
+    * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2))   
 
 ### WAS
 * [What is WAS?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WAS%3F)   
