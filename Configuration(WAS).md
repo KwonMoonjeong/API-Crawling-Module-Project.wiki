@@ -11,12 +11,14 @@
 * 언어 : English
 * 키보드 : korean
 
+
 ## IP 설정
 * Subnet : 10.0.0.0/16
 * Address : 10.0.4.25
 * Gateway : 10.0.0.254
 * Name Server : 168.126.63.1, 168.126.63.2
 * search domains : 168.126.63.1, 168.126.63.2
+
 
 ## profile
 * user name : infosec-was
