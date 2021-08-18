@@ -27,13 +27,14 @@
 - Apache 서버의 프로세스가 블록킹(blocking)이 되면 요청을 처리하지 못하고, 처리가 완료될 때까지 계속 대기합니다. 
 - Keep Alive를 이용해 해결이 가능하지만, Keep Alive 때문에 대량 접속 시 효율이 떨어집니다.
 
-Keep Alive : 한 번 통신이 이루어지면 접속이 끊어 버리지 않고 KeepAliveTimeOut 시간 동안 끊지 않고 다음 접속 대기하는 것입니다.
+(Keep Alive : 한 번 통신이 이루어지면 접속이 끊어 버리지 않고 KeepAliveTimeOut 시간 동안 끊지 않고 다음 접속 대기하는 것)
 
 ## Nginx
 
 프로그램의 흐름이 이벤트에 의해 결정이 되는 Event Driven 방식의 웹 서버입니다. (Event-Driven 처리 기반 구조)
 
 - Event-Driven 처리 기반 구조는 여러 개의 커넥션을 모두 Event-Handler를 통해 비 동식 방식으로 처리해 먼저 처리되는 것부터 로직이 진행하도록 합니다. 이러한 기법의 주 사용 목적은 대화형 프로그램을 만드는 데 사용하는데 PCP 처리와 유사합니다.
+
 (Event-Driven 방식 : 요청에 대한 각 상태를 정해서 Event가 발생할 때마다 event를 처리하는 것)
 
 - NginX는 스레드를 많이 사용하지 않기 때문에context Switching비용이 적고CPU소모도 낮습니다.
