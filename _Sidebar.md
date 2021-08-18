@@ -16,6 +16,7 @@
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-WEB-Server%3F">What is WEB Server?</a></li>
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/CONFIGURATION(WEB)">Configuration</a></li>
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST)">HTTP Method(GET/POST)</a></li>
+    <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Proxy%3F">What is Proxy?</a></li>
   <h3>Apache</h3>
      <ul>
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F">What is Apache?</a></li>
