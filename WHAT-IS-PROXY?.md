@@ -15,3 +15,6 @@
 
 - A 라는 회사가 example.com 이라는 고객용 웹 서비스를 만들었을 경우 이를 서비스하기 위해서는 리버스 프록시에 대한 이해가 필수이다. 리버스 프록시는 클라이언트가 외부망에, 접속하고자 하는 서버가 내부에 있을 때 리버스 프록시로 웹 서버를 설정할 경우 사용자가 example.com 웹 서비스에 데이터를 요청하면 Reverse Proxy 는 이 요청을 받아서 내부 서버(보통 WAS)에서 데이터를 받은 후에 이 데이터를 사용자에게 다시 전달하게 된다.
 
+## REFERENCE
+- https://www.lesstif.com/system-admin/forward-proxy-reverse-proxy-21430345.html
+
