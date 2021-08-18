@@ -6,7 +6,7 @@
 1. sudo update-alternatives --config python 을 입력하면 python 버전을 변경 가능하다. 
 (update-alternatives: error: no alternatives for python : python에 대한 alternative가 설정된것이 없음을 알리는 error)  
 
-2. --install [symbolic link path] python [real path] number 명령어를 이용해 버전 등록
+2. --install [symbolic link path] python [real path] number 명령어를 이용해 버전 등록  
  $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8. 1  
 (python 위치 확인 : whereis python)
 
