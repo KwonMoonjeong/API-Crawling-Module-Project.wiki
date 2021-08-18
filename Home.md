@@ -1,4 +1,3 @@
-<h1><a href="https://github.com/KwonMoonjeong/module_project1/wiki">Home</a></h>
 <h2><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Team-Introduction">Project Team</a>
 <h2><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Project-Plan">Project Plan</a>
 <h2>Hyper-V</h2>
