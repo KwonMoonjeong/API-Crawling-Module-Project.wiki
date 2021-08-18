@@ -13,6 +13,5 @@
 * Event MPM : Keep Alive한 Apache의 요청을 그대로 맺어주는 것이 아니라, 요청을 처리하는 쓰레드를 따로 두어 분산된 처리   
 * Asynchronous Support : 비동기 읽고/쓰기에 대한 기능을 지원   
 
-## 4. (참고) [Apache vs Nginx](https://github.com/KwonMoonjeong/module_project1/wiki/Apache-vs-Nginx)
 
 \<출처 : https://linux.systemv.pe.kr/apache-2-4-new-features >
