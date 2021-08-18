@@ -36,6 +36,18 @@ Deny from all
 2. 이후 OS : Apache/2.4.18 (Ubuntu)로 노출되는 서버 정보가  Prod : Apache로 변경된다.  
 
 ## /etc/apache2/sites-available/000-default-.conf 설정  
+* 프록시 설정
+1. $ sudo a2enmod proxy (연결을 리다이렉션하기 위한 기본 Apache 모듈)
+2. $ sudo a2enmod proxy_http (HTTP 연결 프록시에 대해 지원을 추가)
+3. $ sudo systemctl restart apache2 (아파치 재시작)
+4. 000-default.conf 파일에서 다음과 같이 추가한다.  
+\<VirtualHost *:80>  
+    ProxyPreserveHost On  
+
+    ProxyPass /test http://10.0.4.25:8080/  
+    ProxyPassReverse /test http://10.0.4.25:8080/  
+\</VirtualHost>
+  
 * 에러페이지 설정  
 1. 에러 코드와 에러 페이지에 있는 내용은 공격자에게 서버에 대한 정보를 제공하고 2차적인 공격을 할 수 있게 해주는 정보가 된다.  
 2. 설정파일에서 ErrorDocument 옵션을 다음과 같이 추가한다.  
