@@ -35,7 +35,7 @@ Deny from all
 (ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)   
 2. 이후 OS : Apache/2.4.18 (Ubuntu)로 노출되는 서버 정보가  Prod : Apache로 변경된다.  
 
-## /etc/apache2/sites-available/000-default-.conf 설정  
+## /etc/apache2/sites-available/000-default.conf 설정  
 * 프록시 설정
 1. $ sudo a2enmod proxy (연결을 리다이렉션하기 위한 기본 Apache 모듈)
 2. $ sudo a2enmod proxy_http (HTTP 연결 프록시에 대해 지원을 추가)
