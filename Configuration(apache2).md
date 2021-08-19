@@ -67,3 +67,4 @@ ErrorDocument 403 /403.html
 * Glossary - Application Security Terminology, https://www.whitehatsec.com/glossary/content/directory-indexing 
 * 해킹 비밀 노트 - apache 디렉터리 인덱싱 제거 및 http method 제한, https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=crehacktive3&logNo=220976096674
 * Geundi - 레이스 컨디션(Race Condition), https://geundi.tistory.com/48
+* Server - 아파치 보안 설정, https://blog.limelee.xyz/entry/%EC%95%84%ED%8C%8C%EC%B9%98%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95
