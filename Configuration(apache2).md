@@ -23,10 +23,10 @@ server version : Apache/2.4.41 (Ubuntu)
 Order deny,allow  
 Allow from all  
 \</Limit>  
-\<LimitExecpt GET POST>  
+\<LimitExcept GET POST>  
 Order deny,allow  
 Deny from all  
-\</LimitExecpt>  
+\</LimitExcept>  
 2. 이후 Get POST 메소드만 허용하고 이외의 메소드는 거부한다.  
 
 ## /etc/apache2/conf-available/security.conf 설정
