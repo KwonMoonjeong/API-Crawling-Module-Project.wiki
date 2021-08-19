@@ -9,15 +9,23 @@ server version : Apache/2.4.41 (Ubuntu)
  
 ## /etc/apache2/apache2.conf 설정  
 * 디렉토리 인덱싱 차단
+
+: 디렉토리 인덱싱(=디렉토리 브라우징)은 웹서버가 디렉토리 목록을 노출하는 것이다. 이를 통해 공격자가 서버의 구조, 파일의 호출 방식을 파악하여 공격할 수 있다.
 1. <Directory (경로)> Options의 indexes 제거  
 2. Options Indexes FollowSymLinks ->
     Options FollowSymLinks   
-3. 이후 (경로)와 하위 디렉터리는 디렉토리 인덱싱을 시도할 시 에러를 출력  
+3. 이후 (경로)와 하위 디렉터리는 디렉토리 인덱싱을 시도할 시 에러를 출력
+  
 * 심볼릭 링크 차단
+
+: 심볼링 링크는 윈도우즈의 '바로가기' 기능 처럼 단순히 원본파일을 가리키도록 링크만 연결 시켜둔 것이다. 이 심볼릭 링크 파일을 수정하면 원본 파일도 수정이 되기 때문에 차단이 필요하다.
 1. <Directory (경로)> Options의 FollowSymLinks 제거  
 2. Options FollowSymLinks -> Options None  
 3. 이후 심볼릭 링크로 서버 루트 위의 파일을 열람할 수 없게 된다.  
+
 * HTTP Method 제한
+
+: PUT, DELETE와 같은 HTTP 메서드는 웹 서버에서 파일을 생성하거나 삭제할 수 있으므로 필요한 메서드만 사용하여야 한다.
 1. <Directory (경로)>에 다음과 같은 구문을 추가  
 \<Limit GET POST>  
 Order deny,allow  
@@ -54,3 +62,8 @@ Deny from all
 ErrorDocument 404 /404.html  
 ErrorDocument 403 /403.html
 3. 이후 404에러 또는 403 에러가 발생 시 404.html 또는 403.html 파일을 보여준다
+
+## References
+* Glossary - Application Security Terminology, https://www.whitehatsec.com/glossary/content/directory-indexing 
+* 해킹 비밀 노트 - apache 디렉터리 인덱싱 제거 및 http method 제한, https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=crehacktive3&logNo=220976096674
+* Geundi - 레이스 컨디션(Race Condition), https://geundi.tistory.com/48
