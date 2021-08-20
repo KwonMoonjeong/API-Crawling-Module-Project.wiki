@@ -25,3 +25,4 @@
 2.실행  
 
     $ FLASK_APP=~/backend1.py flask run --host=0.0.0.0 --port=8080 >/dev/null 2>&1 &
+    $ python3 backend1.py
