@@ -63,8 +63,13 @@ ErrorDocument 404 /404.html
 ErrorDocument 403 /403.html
 3. 이후 404에러 또는 403 에러가 발생 시 404.html 또는 403.html 파일을 보여준다
 
+> 404 error : HTTP 404 또는 찾을 수 없습니다, Not found 오류 메시지는 클라이언트가 서버와 통신할 수는 있지만 서버가 요청한 바를 찾을 수 없다는 것을 가리키는 HTTP 표준 응답 코드이다.                                                
+403 error : HTTP 403, 403 Forbidden은 서버가 허용하지 않는 웹 페이지나 미디어를 사용자가 요청할 때 웹 서버가 반환하는 HTTP 상태 코드이다. 다시 말해, 클라이언트가 서버에 도달할 수 있어도 서버가 페이지 접근 허용을 거부했다는 것을 뜻한다.
+
 ## References
 * Glossary - Application Security Terminology, https://www.whitehatsec.com/glossary/content/directory-indexing 
 * 해킹 비밀 노트 - apache 디렉터리 인덱싱 제거 및 http method 제한, https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=crehacktive3&logNo=220976096674
 * Geundi - 레이스 컨디션(Race Condition), https://geundi.tistory.com/48
 * Server - 아파치 보안 설정, https://blog.limelee.xyz/entry/%EC%95%84%ED%8C%8C%EC%B9%98%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95
+* https://ko.wikipedia.org/wiki/HTTP_403
+* https://ko.wikipedia.org/wiki/HTTP_404
