@@ -30,6 +30,7 @@
     <li><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS)">Configuration</a></li>
   <h3>Python</h3>
      <ul>
-     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python)">Configuration</a></li>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python)">Configuration(python)</a></li>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(flask)">Configuration(flask)</a></li>
      </ul>
   </ul>
