@@ -28,7 +28,6 @@
 * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/CONFIGURATION(WEB))  
 * [HTTP Method(GET/POST)](https://github.com/KwonMoonjeong/module_project1/wiki/HTTP-Method(GET-POST))  
 * [What is Proxy?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Proxy%3F)
-
 * Apache  
   * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)    
   * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2))  
