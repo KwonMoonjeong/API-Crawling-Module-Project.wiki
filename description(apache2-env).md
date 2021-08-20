@@ -16,8 +16,46 @@
 * ports.conf  
 필수적인 기본 구성 파일, 이 파일에서 요청되는 연결을 위한 수신 포트 설정
 
-* mods-enabled  
+* mods-enabled, conf-enabled, sites-enabled  
 각각 모듈, 전역 구성 조각 파일 또는 가상 호스트 구성을 관리하는 특정 구성 조각 파일이 포함  
 각 *-available/ 디렉터리는 사용 가능한 구성 파일에 대응되는 심볼릭 링크 파일을 구성하여 활성화 할 수 있다.  
+
+## apache2.conf 지시어 설명서  
+
+* ServerRoot "/etc/apache2"  
+단순히 서버 설치 디렉터리 의미뿐만 아니라 Apache2 서버의 구성 설정, 오류정보, 로그 기록 파일의 위치를 설정한다. (파일 내에는 주석처리 되어있지만 기본 값으로 /etc/apache2이다.)  
+
+* Mutex file:${APACHE_LOCK_DIR} default   
+구문 : (Mutex mechanism [default|mutex-name] ... [OmitPID])  
+httpd 및 모듈이 리소스에 대한 엑세스를 직렬화하는 데 사용하는 메커니즘과 추가적으로 잠금 파일 위치를 설정할 때 사용한다. (특별한 이유가 없다면 따로 설정하지 않는 것을 권장)  
+
+* DefaultRuntimeDir ${APACHE_RUN_DIR}  
+기본 런타임 디렉터리를 APACHE_RUN_DIR 변수에서 지정한 값으로 지정한다.    
+APACHE_RUN_DIR 변수는 envvars 파일에 설정되어 있다.  
+기본 값은 export APACHE_RUN_DIR=/var/run/apache2$SUFFIX  
+
+* PidFile ${APACHE_PID_FILE}  
+서버가 시작될 때 프로세스 식별 번호를 기록하는 파일을 지정한다.  
+이 변수 내용은 envvars에 설정해서 사용한다.  
+
+* Timeout 300  
+서버와 클라이언트 간의 전송 및 수신 최대 대기 시간을 설정한다. 단위는 '초'이다. 설정 시간 내에 어떤 응답도 발생하지 않으면 연결을 끊는다.  
+
+* KeepAlive On
+http 지속적 연결(persistent connection) 여부를 설정한다.  
+3-way handshake 연결 할 때 하나의 오청마다 일일이 연결하고 끊기를 반복해서 불필요한 자원을 낭비한다. 
+이를 보완하고자 keepAlive 기능을 사용하면 한번 연결된 커넥션을 재사용함으로 써 시간과 자원을 아낄 수 있다.  
+
+* MaxKeepAliveRequest 100  
+KeepAlive가 활성화 되어 있을 때 지속적 연결 중에 연결 당 허용할 최대 요청 수이다. 무제한을 허용하고 싶으면 0으로 설정하면 된다.  
+
+* KeepAliveTimeout 5  
+서버가 지속적 연결에 대한 후속 요청을 기다리는 시간이다.  
+Apache 서버가 연결을 닫기 전에 동일한 연결에서 동일한 클라이언트의 후속 요청을 기다리는 시간(초)를 설정한다.  
+
+
+
+
+
 
 
