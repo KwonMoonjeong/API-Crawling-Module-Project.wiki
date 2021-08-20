@@ -35,6 +35,9 @@ Allow from all
 Order deny,allow  
 Deny from all  
 \</LimitExcept>  
+>Limit 옵션은 해당 메소드에 대한 설정이고
+LimitExcept는 해당 메소드를 제외한 메소드에 대한 설정이다.
+
 2. 이후 Get POST 메소드만 허용하고 이외의 메소드는 거부한다.  
 
 ## /etc/apache2/conf-available/security.conf 설정
