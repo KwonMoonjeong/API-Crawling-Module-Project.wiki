@@ -6,6 +6,8 @@
 
 - Apache는 클라이언트 요청 하나당 스레드 하나가 처리하는 구조로 사용자가 많으면 스레드 생성, 메모리 및 CPU 낭비가 심합니다.
 - 즉, 요청이 많을수록 CPU와 메모리 사용이 증가하기 때문에 성능이 저하될 수 있습니다.
+- 프로세스 : 컴퓨터에서 메모리에 올라와 실행되고 있는 프로그램
+- 프로세스 내에서 실행되는 여러 흐름의 단위
 
 2. MPM 방식 처리 ( Multi Processing Module )
 
@@ -42,4 +44,5 @@
 - Event-Driven 처리 방식을 사용하다 보니 프로세스를 Fork 하거나 스레드를 사용하는 아파치와 달리 CPU와 관계없이 모든 IO들을 전부 Event Listener로 미루기 때문에 흐름이 끊기지 않고 응답이 빠르게 진행이 되어 1개의 프로세스로 더 빠른 작업이 가능하게 될 수 있습니다. 이 때문에 메모리 측면에서 NginX가 System Resource를 적게 처리한다는 장점이 있습니다.
 
 ## References
-Web Programming, 웹 서버 소프트웨어 Apache 와 NginX 비교, 2019. 8. 22. 10:29 https://cntechsystems.tistory.com/24
+- Web Programming, 웹 서버 소프트웨어 Apache 와 NginX 비교, 2019. 8. 22. 10:29 https://cntechsystems.tistory.com/24
+- [OS] 프로세스와 스레드의 차이, https://gmlwjd9405.github.io/2018/09/14/process-vs-thread.html
