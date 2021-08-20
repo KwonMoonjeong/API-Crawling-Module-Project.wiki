@@ -34,7 +34,7 @@
 * [What is Proxy?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Proxy%3F)
 * Apache  
   * [What is Apache?](https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F)    
-  * [description](https://github.com/KwonMoonjeong/module_project1/wiki/description(apache2-env))
+  * [Description](https://github.com/KwonMoonjeong/module_project1/wiki/description(apache2-env))
   * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2))  
   * [Apache vs Nginx](https://github.com/KwonMoonjeong/module_project1/wiki/Apache-vs-Nginx)  
 
