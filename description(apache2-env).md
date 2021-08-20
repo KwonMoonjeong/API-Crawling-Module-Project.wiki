@@ -82,6 +82,42 @@ DNS 조회를 활성화하여 서버에 접속을 요청하는 클라이언트 �
 |trace1|추적 메시지|
 |trace2|추적 메시지
 
+* IncludeOptional mods-enalbed/*.load  
+서버 구성 파일 내에서 다른 구성 파일(주로 모듈 등)을 포함 할 수 있다.
+
+* Include ports.conf  
+수신할 포트 목록 설정을 인클루드한다.  
+
+* <Directory (경로)> 지시어들 </Directory>  
+options FollowSymLinks : 심볼릭 링크 허용  
+AllowOverride None : 엑세스 인증 파일 무시, AccessFileName에 지정된 파일(일반적으로 .htaccess<분산구성파일>)을 액세스 인증 파일로 인정하지 않아 해당 파일을 새로운 접근 인증 방식으로 재정의하지 않는다. 보안 등을 위해 아주 제한적인 접근만을 허용할 때에 사용한다.  
+Require all denied : 해당 디렉터리에 대한 모든 접근을 거부한다.  
+Require all granted : 해당 디렉터리에 대한 모든 접근을 허용한다.  
+
+* AccessFileName .htaccess  
+서버가 어떤 문서에 대한 요청을 처리를 할 때 해당 문서 경로의 디렉터리마다 AccessFileName 지시어에 지정된 환경설정 파일을 찾아 가장 가까운 첫 번째 파일을 적용한다.  
+
+* <FilesMatch "^\.ht"> Require all denied </FilesMatch>  
+클라이언트가 'ht'로 시작하는 모든 파일에 대한 접근을 거부한다.  
+
+* LogFormat 
+로그 파일에 사용할 형식을 설정한다.  
+
+|형식|설명|
+|---|---|
+|%h|원격 호스트네임|
+|%l|연격 로그네임|
+|%u|요청이 인증된 원격 사용자|
+|%t|수신한 요청 시각|
+|%r|요청의 첫 줄|
+|%s|상태|
+|%O|헤더를 포함한 전송 바이트 수|
+|%b|HTTP 헤더를 제외한 응답 크기 (바이트)|
+
+* IncludeOptional conf-enabled/*.conf  
+서버 구동 시 읽어들여 활성화할 추가 구성 지시문을 설정한다. 
+
+
 
 
 
