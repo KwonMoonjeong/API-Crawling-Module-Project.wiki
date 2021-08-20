@@ -8,7 +8,10 @@
 
 
 ## 백엔드 서버 테스트
-1.$ sudo vi ~/backendtest.py  
+1.backendtest.py 생성 
+
+`$ sudo vi ~/backendtest.py  `
+
 
     from flask import Flask 
  
@@ -16,8 +19,9 @@
 
     @app.route('/')  
     def home(): 
-	    return 'Hello World!'  
+        return 'Hello World!'  
 
 
-## 백엔드 실행
+2.실행  
+
     $ FLASK_APP=~/backend1.py flask run --host=0.0.0.0 --port=8080 >/dev/null 2>&1 &
