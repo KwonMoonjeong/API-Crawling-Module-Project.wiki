@@ -40,7 +40,8 @@ Deny from all
 ## /etc/apache2/conf-available/security.conf 설정
 * 서버 버전정보 노출 차단   
 1. ServerTokens OS -> ServerTokens Prod 로 변경  
-(ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)   
+(ServerTokens 설정은 HTTP response의 HTTP Header에 노출되는 서버 정보를 얼마나 보여줄 것인가를 설정할 수 있다.)
+![서버정보](https://user-images.githubusercontent.com/87656523/130168391-2f7b476f-0c3e-494f-ada8-273d1d9cc409.PNG)   
 2. 이후 OS : Apache/2.4.18 (Ubuntu)로 노출되는 서버 정보가  Prod : Apache로 변경된다.  
 
 ## /etc/apache2/sites-available/000-default.conf 설정  
