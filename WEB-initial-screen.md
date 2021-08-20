@@ -10,7 +10,8 @@ html파일 열기
 
 
 ### 2. 코드 작성 후 저장하고 닫기
- ![webinitialscreen](https://user-images.githubusercontent.com/87656523/130164466-3abd5da3-63e3-4e2a-8631-fe1878adde28.PNG) 
+![indexhtml](https://user-images.githubusercontent.com/87656523/130181901-ead0c09a-1470-423b-a431-38f783e7bcd1.PNG)
+
 
 
 
