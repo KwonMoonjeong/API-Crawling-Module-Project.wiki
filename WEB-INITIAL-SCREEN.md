@@ -2,7 +2,8 @@
 
 
 
-### 1. $ sudo vi index.html  //html파일 열기
+### 1. $ sudo vi index.html  
+html파일 열기
 
 
 
@@ -14,8 +15,8 @@
 
 
 
-### 3. $ sudo systemctl restart apache2  //아파치 재시작
-
+### 3. $ sudo systemctl restart apache2  
+아파치 재시작
 
 
 
