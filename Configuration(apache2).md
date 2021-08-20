@@ -59,6 +59,9 @@ LimitExcept는 해당 메소드를 제외한 메소드에 대한 설정이다.
     ProxyPass /test http://10.0.4.25:8080/  
     ProxyPassReverse /test http://10.0.4.25:8080/  
 \</VirtualHost>
+>proxyPreserveHost On : HTTP 요청 헤더의 Host: 부분을 유지하는 옵션이다.                        
+proxypass /<이곳에 경로를 설정해도 된다 ex) 위 세팅을 기준으로 설명했을 때, 외부에서 들어온 10.0.0.10/test 요청을  http://10.0.4.25:8080/로 변환시켜주는 기능이다                                          
+proxypassReverse /<이곳에 경로를 설정해도 된다 ex) 위의 것과 기능은 동일하지만, 내부에서 리다이렉트가 일어났을때 생성되는 URL의 도메인이 http://10.0.4.25:8080/ 이 되버리기 때문에 이를 다시 10.0.0.10/test 으로 변환해주는 기능이다
   
 * 에러페이지 설정  
 1. 에러 코드와 에러 페이지에 있는 내용은 공격자에게 서버에 대한 정보를 제공하고 2차적인 공격을 할 수 있게 해주는 정보가 된다.  
@@ -77,3 +80,4 @@ ErrorDocument 403 /403.html
 * Server - 아파치 보안 설정, https://blog.limelee.xyz/entry/%EC%95%84%ED%8C%8C%EC%B9%98%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95
 * https://ko.wikipedia.org/wiki/HTTP_403
 * https://ko.wikipedia.org/wiki/HTTP_404
+*https://velog.io/@always0ne/Proxy-Pass%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-Apache-Web-Server%EC%97%90-WAS-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0
