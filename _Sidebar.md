@@ -21,7 +21,7 @@
      <ul>
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/What-is-Apache%3F">What is Apache?</a></li>
      <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(apache2)">Configuration</a></li>
-     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Apache-vs-Nginx">Apache-vs-Nginx</a></li>
+     <li type="circle"><a href="https://github.com/KwonMoonjeong/module_project1/wiki/Apache-vs-Nginx">Apache vs Nginx</a></li>
      </ul>
   </ul>
 <h2>WAS</h2>
