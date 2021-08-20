@@ -46,5 +46,5 @@
 * [Configuration](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(WAS))  
 * Python  
   * [Configuration(python)](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(python))
-  * [Configuration(flask)](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(flask))
+  * [install flask & backend test](https://github.com/KwonMoonjeong/module_project1/wiki/Configuration(flask))
 </details>
