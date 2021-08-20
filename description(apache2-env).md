@@ -63,8 +63,24 @@ DNS 조회를 활성화하여 서버에 접속을 요청하는 클라이언트 �
 방문자들에 대한 접근은 /var/log/apache2/access.log에 기록된다.  
 만약 설정이 On인 경우 IP에 대하여 DNS 질의를 하게 된다.(성능을 떨어뜨릴 수 있다.)  
 
-* ErrorLog $/error.log  
+* ErrorLog ${APACHE_LOG_DIR}/error.log  
+서버의 오류를 APACHE_LOG_DIR 변수가 지정한 디렉터리 안의 error.log 파일에 기록한다.
 
+* LogLevel warn  
+오류 로그에 기록되는 메시지의 상세 정도를 조정한다.  
+
+|Level|설명|
+|---|---|
+|emerg|최고 위험 등급의 긴급 상황 발생 시|
+|alert|즉시 문제 해결 조치가 필요한 상황 발생 시|
+|crit|위 두 단계 정도까지는 아니지만 치명적인 시스템 문제 발생 시|
+|error|오류 발생 시|
+|warn|주의가 필요한 문제 발생 시|
+|notice|일반적이긴 하지만 꽤 중요한 상황 발생시|
+|info|서버 운용 상 필요한 정보 제공 필요 시|
+|debug|디버깅 작업 수준|
+|trace1|추적 메시지|
+|trace2|추적 메시지
 
 
 
